@@ -1,0 +1,2 @@
+# Install the model package from GitHub (main branch)
+git+https://github.com/PagnaMMA/irrigation-automation-model-package.git@v0.1.2
